@@ -1,0 +1,845 @@
+[1.27s --> 3.64s]  SPEAKER_01:
+En primer lugar, muchas gracias por participar.
+
+[4.30s --> 10.04s]  SPEAKER_01:
+Vamos a hacer una dinámica con una conversación donde haré una pregunta y trataré
+
+[12.90s --> 40.21s]  SPEAKER_01:
+que todos respondan a las preguntas y además haré o al final una tanda de preguntas para que contesten una pequeña encuesta que haré entonces poniendo en contexto queremos conocer desde la iniciativa de datos e inteligencia artificial sus perspectivas de cómo o sus preferencias dentro de la elección y lo que tiene que tener un magíster en inteligencia artificial entonces como ustedes
+
+[41.07s --> 46.59s]  SPEAKER_01:
+ex estudiante, aparte de una carrera que guía a este magíster, nos importa su perspectiva.
+
+[48.19s --> 57.26s]  SPEAKER_01:
+Entonces voy a comenzar con la primera pregunta, que es, ¿qué le llevaría a tomar la decisión de cursar un magíster ahora?
+
+[58.27s --> 62.74s]  SPEAKER_01:
+y qué condiciones de su vida dependen como para que éste se realice.
+
+[63.08s --> 69.12s]  SPEAKER_01:
+Condiciones de vida me refiero a trabajo, familia, o lo que ustedes consideren pertinentes.
+
+[69.42s --> 73.66s]  SPEAKER_01:
+Entonces, Leonardo, ¿pudieses comenzar?
+
+[75.36s --> 78.76s]  SPEAKER_04:
+Ok, sí.
+
+[78.82s --> 85.82s]  SPEAKER_04:
+Para poder tomar una decisión así, primero pienso en mi estabilidad.
+
+[89.35s --> 98.35s]  SPEAKER_04:
+Y segundo, emocionalmente, si estoy en condiciones de poder dedicar el tiempo necesario.
+
+[98.79s --> 113.74s]  SPEAKER_04:
+Para ser un magistro, por lo menos son dos años, entonces hay que apartar tiempo, considerar también conversarlo con la familia, y en base a ese resultado he tomado la decisión de tomar ciertos cursos diplomados o magistros.
+
+[113.80s --> 114.96s]  SPEAKER_04:
+Perfecto.
+
+[115.00s --> 115.40s]  SPEAKER_04:
+Christian.
+
+[117.96s --> 134.73s]  SPEAKER_00:
+Bueno, yo creo que va como por la mano lo que dijo Leonardo, y aparte como la motivación para tomar a un maestro como tal, yo creo que como lo que puedo ofrecer, como más que el contenido esté actualizado, que esté pasando como a temas que quizá no a la vanguardia,
+
+[135.51s --> 162.22s]  SPEAKER_00:
+y no tan enfocado como a cosas antiguas, porque he visto harto magisters que salen como... no se, algunos magisters de Data Science que me meto y salen como temas de... no se, tipo... cosas muy antiguas relacionadas al tema como de Data Science, como de redes neuronales pero antiguas y lo que estaría bueno con un magister es que sea lo más actualizado posible, como que está bien en la vanguardia y aparte tener tiempo y todo eso, pero yo creo que lo más importante es como el temario
+
+[162.94s --> 164.84s]  SPEAKER_01:
+Perfecto, gracias.
+
+[164.86s --> 165.24s]  SPEAKER_01:
+¿Arturo?
+
+[169.94s --> 181.89s]  SPEAKER_03:
+Bueno, yo estoy cursando ahora un diploma de ciencia de datos y voy a cursar otro diploma de inteligencia artificial ahí en el DCC.
+
+[186.13s --> 190.31s]  SPEAKER_03:
+Después hay la posibilidad, a lo mejor, de proseguir con esos estudios como un magíster.
+
+[192.50s --> 207.54s]  SPEAKER_03:
+que es un magíster que se llama de Tecnologías de la Información, que podría incluir estos dos sabores, porque yo estaría tomando esos dos diplomas.
+
+[208.72s --> 214.21s]  SPEAKER_03:
+En general, porque yo en este minuto no estoy trabajando en esa área,
+
+[216.46s --> 232.43s]  SPEAKER_03:
+Claro, yo los dos diplomas los voy a hacer, pero para seguir y a lo mejor sacar el magíster, a mí me interesaría ver si puedo encontrar, haciendo estos dos diplomas, trabajo en el área para que sea relevante y tenga alguna continuidad.
+
+[233.13s --> 240.36s]  SPEAKER_03:
+Porque en general, pienso que los magísteres estos de Vespertino, que son como profesionales,
+
+[241.96s --> 249.30s]  SPEAKER_03:
+Si tú después no trabajas en eso después, se pierde un poco.
+
+[249.72s --> 255.86s]  SPEAKER_03:
+Y esto, generalmente, a propósito de lo que hablaba Cristian, siempre se va a estar actualizando.
+
+[255.88s --> 262.45s]  SPEAKER_03:
+Entonces, la verdad es que para mí no es un tema que sea actual al momento porque eso va a ir cambiando, va a ir cambiando, va a ir cambiando.
+
+[262.71s --> 266.51s]  SPEAKER_03:
+Más bien es la solidez del programa en el sentido que te
+
+[269.07s --> 291.33s]  SPEAKER_03:
+que te den un poco herramientas para pensar, para enfrentar, justamente para enfrentar esos cambios que sí o sí van, que son los cambios tecnológicos, etcétera, que te sientas seguro después de que eres capaz de aprender cualquier cosa, si es que eso es posible, si te puedo enseñar eso, porque a lo mejor es como un rasgo de personalidad también.
+
+[293.78s --> 294.96s]  SPEAKER_01:
+Matías, bienvenido.
+
+[295.50s --> 301.98s]  SPEAKER_01:
+Para situarte la pregunta, estoy preguntando si... ¿Qué les llevaría a tomar la decisión de cursar un magíster?
+
+[302.04s --> 306.78s]  SPEAKER_01:
+Si hay condiciones... ¿Qué condiciones determinan esa decisión?
+
+[307.82s --> 315.17s]  SPEAKER_01:
+Entonces, le cedo la palabra a Oreji para que responda.
+
+[315.21s --> 316.67s]  SPEAKER_05:
+Bueno, sí, Cristóbal.
+
+[318.99s --> 322.63s]  SPEAKER_05:
+Ya, lo primero, lo más importante, es que
+
+[323.55s --> 327.23s]  SPEAKER_05:
+gente que tiene que llegar normalmente con el primer estudio y ya está trabajando ¿vale?
+
+[327.27s --> 339.12s]  SPEAKER_05:
+por lo general son alumnos que están entrando en el mundo laboral y entran con sus habilidades entonces el horario es crucial ¿ok?
+
+[339.66s --> 351.89s]  SPEAKER_05:
+el horario del primer filtro que nosotros vemos es a la hora de tomar un diploma y tiene que ser un horario de perfil normalmente que tome un rango de horas entre seis, seis y media
+
+[352.88s --> 381.38s]  SPEAKER_05:
+puede ser hasta las 10 de la noche o máximo puede ser 9 y media y los días sábados incluidos también para poder estudiar el horario es fundamental, es el primer factor que uno ve al estudiar porque si no se compatibiliza con el trabajo es imposible que uno lo pueda poner lo segundo es el enfoque que le dan yo he visto una diferencia, por ejemplo la Universidad de Chile Universidad Católica de Los Hachos donde estudio
+
+[382.23s --> 410.33s]  SPEAKER_05:
+que normalmente es un enfoque académico o un enfoque industrial y me gustaría que estuvieran ambos, porque la industria se sostiene en las bases teóricas académicas y las bases teóricas académicas se tienen que aplicar en el mundo entonces, nuevamente estaría, bueno, la base en matemáticas o también aplicado áreas como astronomía, medicina, minería, agricultura
+
+[411.98s --> 416.82s]  SPEAKER_05:
+Todo lo que se está viendo actualmente como LLM, computación evolutiva, optimizaciones...
+
+[416.87s --> 420.57s]  SPEAKER_05:
+Esto es lo último de la bancuartía.
+
+[421.45s --> 423.69s]  SPEAKER_05:
+Sería atractivo para tomar un magistro.
+
+[423.71s --> 425.19s]  SPEAKER_01:
+Perfecto, gracias.
+
+[425.69s --> 426.31s]  SPEAKER_01:
+¿Y Matías?
+
+[427.91s --> 429.07s]  SPEAKER_02:
+Hola, ¿se escucha bien?
+
+[431.07s --> 445.12s]  SPEAKER_02:
+Bueno, incorporándome a la pregunta de qué es lo que podría llevar a que un Magister sea buena elección, me parece que igual es súper importante el horario, como decía el compañero.
+
+[446.16s --> 461.25s]  SPEAKER_02:
+Y al mismo tiempo me parece que poder continuar con esa senda que la universidad estaba tratando de poder inculcar a través de su diploma, que uno puede incorporarse siendo de una universidad externa, siendo de... incluso de otro país.
+
+[461.81s --> 469.01s]  SPEAKER_02:
+Me parece una oportunidad súper grande para personas que están tratando de insertarse en el mundo laboral chileno, por ejemplo.
+
+[470.25s --> 478.45s]  SPEAKER_02:
+Y al mismo tiempo me parece que tomar un máster que esté ligado con la ciencia de datos va de la mano con la digitalización.
+
+[478.48s --> 492.25s]  SPEAKER_02:
+Si es que hoy en día estamos en un contexto global en donde el trabajo remoto es lo que va a llevar a poder revolucionar los trabajos futuros, por ejemplo.
+
+[495.11s --> 522.41s]  SPEAKER_02:
+lo que me parece muy importante es poder seguir este camino del magisterio yo también tengo muchas ganas de poder hacerlo, hoy en día estoy desempleado pero aún así he hecho como ciertos empleos que son pasantías, ligados a la programación de datos como asistente de investigación también he trabajado y el diplomado me ayudó bastante para poder
+
+[523.70s --> 549.37s]  SPEAKER_02:
+incorporarme a este mundo laboral que es full análisis de datos y es lo que me gusta pero claro, para poder optar a veces es mágico, uno tiene que sí o sí tener como ya la base de lo que es la programación de datos, de lo que es la minería de datos, lo que es el machine learning, poder entender todos estos conceptos y así poder aplicarlos con una fuerte
+
+[552.40s --> 558.03s]  SPEAKER_02:
+predicción de lo que pueda ocurrir como en algún hecho social contingente hoy en día.
+
+[561.47s --> 584.70s]  SPEAKER_01:
+Gracias por la respuesta y eso va guiado a la segunda pregunta que me gustaría hacer, que es ¿Cómo ven ustedes compartir con personas de distintas disciplinas, de distintas industrias, distintas perfiles, si como lo ven como un valor agregado dentro de un programa o no les parece relevante?
+
+[585.52s --> 589.31s]  SPEAKER_01:
+Ahí Matías si puedes contestar directamente.
+
+[592.51s --> 606.00s]  SPEAKER_02:
+Me parece que este tipo de trabajos sí o sí tienen que estar de la mano con un equipo detrás, ya que como analista independiente uno puede encontrarse ya con ciertas...
+
+[609.14s --> 632.23s]  SPEAKER_02:
+problemitas, por así decir, como en el camino de la investigación, que uno tiene que sí o sí apoyarse con un compañero porque, bueno, dos cabezas son mejor que una, pero al mismo tiempo igual uno tiene que comprender que existen metodologías diferentes como cada persona, existen también formas de poder describir hechos sociales a través de como distintas
+
+[633.84s --> 640.46s]  SPEAKER_02:
+de aristas que uno quiera como poder hacer ver en lo que quiera como investigar.
+
+[641.42s --> 652.14s]  SPEAKER_02:
+Pero claramente un grupo de investigaciones es lo que sí o sí tiene que estar de la mano con todo este tipo de empleos que son la ciencia de datos.
+
+[652.18s --> 652.54s]  SPEAKER_01:
+Gracias.
+
+[652.56s --> 653.92s]  SPEAKER_01:
+¿Y Leonardo?
+
+[660.95s --> 672.54s]  SPEAKER_04:
+va, creo que va a depender de cuál es el enfoque, qué tan técnico que va a ser, si muy técnico puede que no nos ofrezca mucho valor tener personal.
+
+[672.56s --> 688.76s]  SPEAKER_04:
+Si hay ciertos ramos, ciertas partes de la materia que son más teóricos o enfocadas más hacia el resultado, puede que ahí sí nos pueda ayudar de su experiencia, pero si no están como, si no están medianamente cercanos
+
+[690.47s --> 717.00s]  SPEAKER_04:
+a lo que es la ciencia de datos o el concepto de asociación por el lado de la estadística, he tenido compañeros que son de la estadística como que sí entienden, o sea, no tienen la expertise técnica, pero sí conocen la otra faceta que quizá nosotros no podamos estar muy a la par y si pueden ser un buen complemento para trabajar en equipo y tener un resultado
+
+[721.58s --> 722.04s]  SPEAKER_01:
+Arturo?
+
+[726.57s --> 736.31s]  SPEAKER_03:
+Bueno, en general yo parto del supuesto de que las personas que estén en el Magister tienen interés en aprender.
+
+[736.41s --> 745.94s]  SPEAKER_03:
+Hoy en día hay muchos cursos gratuitos, entonces la verdad es que la gente puede llegar si quiere preparada, programando en Python o lo que sea.
+
+[746.84s --> 763.98s]  SPEAKER_03:
+y en ese sentido sí encuentro que es un valor agregado que haya personas de otras disciplinas porque bueno, no solo sería por el networking sino que también por las visiones que te pueden aportar y porque me da la impresión a mí que el mercado laboral
+
+[764.95s --> 784.37s]  SPEAKER_03:
+está complicada hoy en día, ya son de más cortas duraciones las carreras, las mini carreras, entonces uno tiene que estar un poco abierto a que de repente se va a tener que estar cambiando y va a ser que a lo mejor, no sé si va a ser tan estable, así que conocer gente de otras áreas y todo, sí, yo creo que es algo bueno, eso.
+
+[784.39s --> 785.39s]  SPEAKER_01:
+Gracias.
+
+[785.43s --> 785.77s]  SPEAKER_01:
+Christian.
+
+[788.36s --> 794.50s]  SPEAKER_00:
+Bueno, yo opino que sí, la mayoría de lo que hice es que es bueno que haya en diferentes áreas en el magister como tal.
+
+[795.76s --> 814.33s]  SPEAKER_00:
+Un ejemplo que puedo dar es que yo estoy dando apoyo como de dando clases y dando apoyo en el área web y en esa área normalmente es como para desarrolladores, pero ha llegado gente como de otras áreas como de medicina, marketing, incluso hay gente que tiene su pequeña PME y se mete.
+
+[814.99s --> 842.40s]  SPEAKER_00:
+y viví como el antes y el después de la IA antes de la IA era como enseñarles lo técnico y les costaba mucho como aprender el lado técnico pero con el tema de la IA como que eso ya en sí ya no es un problema y una vez se encuentra maravillas como hay gente que en verdad ni siquiera tiene como un rol técnico así que yo creo que es buena idea el lado técnico se puede solucionar con temas de apoyo con la IA como tal perfecto y Oreji?
+
+[847.29s --> 855.86s]  SPEAKER_05:
+Yo aquí tengo una opinión dividida porque me ha tocado en muchos casos trabajar y estudiar con gente de la otra área y de la misma área.
+
+[857.44s --> 858.56s]  SPEAKER_05:
+He tenido buena y mala experiencia.
+
+[859.74s --> 863.66s]  SPEAKER_05:
+En el sentido de que... Voy a partir con la mala experiencia primero.
+
+[863.71s --> 867.93s]  SPEAKER_05:
+Porque resulta que le bajan el nivel bastante a los cursos.
+
+[868.61s --> 872.33s]  SPEAKER_05:
+Para poder nivelarse todos los conocimientos que uno aprecia.
+
+[873.77s --> 874.59s]  SPEAKER_05:
+No sé, programación.
+
+[876.29s --> 880.82s]  SPEAKER_05:
+Es muy difícil equilibrar la balanza cuando se centra el juego
+
+[891.50s --> 896.80s]  SPEAKER_05:
+al final se termina hallando la carga de trabajo que es más experimentada.
+
+[900.05s --> 907.03s]  SPEAKER_05:
+Sí, bueno, ese es uno de los problemas más bienes, que el nivel del curso quizá no se balancea muy bien desde el día de hoy,
+
+[908.35s --> 909.61s]  SPEAKER_05:
+de cómo generan las mañas.
+
+[910.37s --> 931.33s]  SPEAKER_05:
+Y por el otro lado, yo he encontrado gente que es economista, ingeniero industrial, físico, matemático, biólogo, que se meten al área de programación, aprenden muy rápido y necesitan aplicar la inteligencia artificial, ya sea para modelar proteínas, modelar sistemas computacionales, de procesos mecánicos, aerodinámicos,
+
+[933.87s --> 937.83s]  SPEAKER_05:
+y usan la inteligencia artificial para utilizar procesos.
+
+[937.85s --> 940.81s]  SPEAKER_05:
+Entonces, va a ser muy...
+
+[940.83s --> 945.08s]  SPEAKER_05:
+Tiene que haber un equilibrio en el filtro.
+
+[946.34s --> 949.52s]  SPEAKER_05:
+No sé cómo sale, pero hay médicos y médicos.
+
+[949.60s --> 953.08s]  SPEAKER_05:
+Hay quienes se han dedicado a la academia y otros que ejercen la profesión.
+
+[953.44s --> 956.27s]  SPEAKER_05:
+Entonces, tiene que haber... ¿Para qué está haciendo el magista?
+
+[956.45s --> 958.45s]  SPEAKER_05:
+¿Es para rellenar su currículum?
+
+[958.49s --> 960.37s]  SPEAKER_05:
+Si de verdad va a ser algo honesto.
+
+[960.77s --> 961.69s]  SPEAKER_05:
+Y si de verdad le interesa.
+
+[963.31s --> 973.39s]  SPEAKER_05:
+para todos en general, pero para un profesor de filosofía, lo mismo, viene de otra área, tiene que ver un filtro, qué es lo que ha hecho y cuál es su motivación, y qué es lo que puede aportar.
+
+[974.71s --> 988.65s]  SPEAKER_01:
+Bien, gracias por la respuesta, fue justo vinculado con esta próxima pregunta, que dice qué es lo que tiene que tener un magíster, o esta malla del magíster, o de cualquier
+
+[989.30s --> 994.54s]  SPEAKER_01:
+diplomado, bootcamps o certificaciones que ustedes conocen para que el compromiso valga la pena?
+
+[997.08s --> 1002.45s]  SPEAKER_01:
+Ahí partiendo oreje... ¿Puedes repetir la pregunta?
+
+[1002.99s --> 1013.83s]  SPEAKER_01:
+¿Qué debería tener la malla de este magister para que el compromiso valga la pena realmente, a diferencia de otros títulos que conocen como diplomados, bootcamps o certificaciones?
+
+[1019.72s --> 1029.80s]  SPEAKER_05:
+Sería bueno incluir un curso inicial o optativo, puede ser optativo inicial, quizá estadística x-t inferencial y todo lo que tenga que ver con esa base.
+
+[1029.82s --> 1037.56s]  SPEAKER_05:
+La mayoría de las tesis se sustentan en eso, los modelos también, entonces, estaría bueno incluirlo.
+
+[1038.16s --> 1044.35s]  SPEAKER_05:
+Ya lo demás, la verdad es que uno puede explotar la imaginación y se le puede ocurrir muchas cosas.
+
+[1045.41s --> 1049.35s]  SPEAKER_05:
+Entonces, yo partiría con la base, una base sólida,
+
+[1050.21s --> 1053.23s]  SPEAKER_05:
+que sea matemática o estadística, y ya después ahí.
+
+[1055.49s --> 1059.00s]  SPEAKER_05:
+La verdad es que tendría que evaluar todo lo que ofrece uno contra otro.
+
+[1066.65s --> 1083.85s]  SPEAKER_03:
+Ya, bueno, en general yo ahí como que no tengo muy claro a qué podría ser la maya porque pienso que en general la gente que se dedica a armar maya o estos programas saben elegir un poco qué es lo que
+
+[1084.97s --> 1089.89s]  SPEAKER_03:
+qué es lo que se necesita, o hacia dónde quieren enfocar el magisterio.
+
+[1089.91s --> 1094.57s]  SPEAKER_03:
+Después uno tendría que ver si eso se adapta un poco a ello.
+
+[1094.61s --> 1100.72s]  SPEAKER_03:
+Yo, por ejemplo, contando mi experiencia personal, más me importa, por ejemplo, la institución.
+
+[1100.76s --> 1103.64s]  SPEAKER_03:
+O sea, yo, por ejemplo, más tengo la confianza, por ejemplo, en la institución.
+
+[1104.24s --> 1109.18s]  SPEAKER_03:
+Por ejemplo, la Universidad de Chile para mí es la mejor, y en particular la Facultad de Ingeniería.
+
+[1110.26s --> 1123.89s]  SPEAKER_03:
+pienso que los profesores son buenos y que te van a presentar un programa que tenga alguna utilidad entonces yo me quedo más tranquilo por eso que por otro lado, porque en realidad, ¿cómo poder elegir yo esto?
+
+[1125.01s --> 1133.69s]  SPEAKER_03:
+además que siempre... claro, un magíster es acotado y es como que si uno siempre ve la punta del iceberg de las cosas, nunca vas a alcanzar a verlo todo, entonces...
+
+[1134.23s --> 1151.24s]  SPEAKER_03:
+tiene que ser gente muy especial que sepa canalizar, que sepa elegir muy bien los temas, lo mínimo que tú vayas a necesitar, pero siempre después tú te vas a tener que seguir para adelante, metiéndote tú solo en los temas, en mayor profundidad y para dónde querés orientar tu tema finalmente.
+
+[1152.50s --> 1152.70s]  SPEAKER_03:
+Eso.
+
+[1153.68s --> 1154.84s]  SPEAKER_01:
+Gracias.
+
+[1154.86s --> 1155.18s]  SPEAKER_01:
+¿Cristian?
+
+[1157.95s --> 1169.48s]  SPEAKER_00:
+Bueno, yo comparto harto la visión de Oregi, que el tema de la nivelación inicial, eso encuentro que buena idea, como iniciar con matemáticas y como que se vayan nivelando, estaría bueno.
+
+[1170.20s --> 1177.71s]  SPEAKER_00:
+Y también el tema como de, podría ser como compromiso docente, porque me acuerdo que en el diploma había un profe que se fue como a Francia,
+
+[1178.49s --> 1179.87s]  SPEAKER_00:
+dejó una clase pendiente y se fue.
+
+[1180.27s --> 1182.11s]  SPEAKER_00:
+Igual eso desmotiva un poco, la verdad.
+
+[1182.99s --> 1190.02s]  SPEAKER_00:
+Pero yo creo que eso va más como enfocado a la nivelación y como compromiso de los docentes, como tal.
+
+[1190.06s --> 1193.02s]  SPEAKER_00:
+Pero, eso.
+
+[1193.06s --> 1195.42s]  SPEAKER_01:
+Gracias.
+
+[1195.44s --> 1195.76s]  SPEAKER_04:
+¿Leonardo?
+
+[1195.86s --> 1205.51s]  SPEAKER_04:
+Igual, creo que es interesante que haya un curso de nivelación, tanto para el lado estadístico, matemático, al lado más técnico,
+
+[1207.63s --> 1217.57s]  SPEAKER_04:
+del lenguaje de programación, base de datos, etc. para lo que no son de nuestra área.
+
+[1218.63s --> 1233.74s]  SPEAKER_04:
+Y otro que sí es interesante también, que haya como un curso, un taller que abarque durante todo el periodo del magíster
+
+[1234.52s --> 1254.99s]  SPEAKER_04:
+como lo tienen en el Diploma de Ingeniería de Sistema, en los cursos, las clases que hay es entre medio de los cursos y van avanzando en los distintos ramos, van aplicando
+
+[1257.80s --> 1272.72s]  SPEAKER_04:
+es un trabajo práctico y creo que sirve bastante útil para que tuviesen como un taller que sea... transversal al curso, al... al... al... al... al... al Magistor.
+
+[1273.73s --> 1285.65s]  SPEAKER_04:
+Y que pueda también, quizá, apoyar para el tema de... del... del trabajo de... proyecto de título, o test y no sé qué, lo que va a ejercer como trabajo final.
+
+[1287.84s --> 1288.30s]  SPEAKER_01:
+Gracias.
+
+[1288.32s --> 1289.46s]  SPEAKER_01:
+¿Y Matías?
+
+[1291.28s --> 1310.38s]  SPEAKER_02:
+Sí, mi opinión va de la mano con lo que decían Gregg y Christian, que es muy importante al principio poder comprender cuáles son las matemáticas estadísticas de lo que es un programa como lo que entrega la Maya de la Chile en el diplomado y en un supuesto magister futuro.
+
+[1311.20s --> 1339.35s]  SPEAKER_02:
+ya que es relevante como que esta competencia matemática se puede hacer ver desde un comienzo y me parece que también al mismo tiempo es un poco más general lo que hay que enseñar como de la programación estadística como tal, como la estadística diferencial, lo que son... lo que me llamó harto la atención en el diplomado es que es full como técnico aplicado
+
+[1340.43s --> 1362.68s]  SPEAKER_02:
+pero me parece que igual le faltó enseñar cuáles son las vías de la metodología de investigación cuantitativa entonces los pequeños caminos o sendas que uno pueda crear para poder investigar o hacer un trabajo cuantitativo
+
+[1363.85s --> 1372.54s]  SPEAKER_02:
+es muy relevante en un comienzo, sobre todo en un equipo de investigación, como para que todos vayan como hacia el mismo rumbo a investigar.
+
+[1375.40s --> 1383.91s]  SPEAKER_02:
+Me gusta que se enseñe a través de la generalización como tal, como que bastante general igual que se enseñe como esta estadística
+
+[1385.42s --> 1391.14s]  SPEAKER_02:
+que se pueda poder aplicar hacia ciertos enfoques que uno vaya acomodándole según lo que quiera trabajar.
+
+[1391.58s --> 1399.74s]  SPEAKER_02:
+Porque, por ejemplo, yo cuando estuve metiéndome a este diplomado me di cuenta que en las mallas de estudios de otras universidades, por ejemplo, para
+
+[1401.50s --> 1407.49s]  SPEAKER_02:
+Ingeniería civil y informática se aplica como hacia las telecomunicaciones.
+
+[1407.51s --> 1424.99s]  SPEAKER_02:
+Entonces, por ejemplo, uno puede aplicar la estadística a través de estudios de seguridad, de tendencias de usuarios, de bancas, de todo lo que es la seguridad ética de datos en Internet.
+
+[1426.71s --> 1437.51s]  SPEAKER_02:
+me parece que la ética de datos es súper relevante también, poder mantenerla siempre en uno de estos programas y mayas, como tal, es lo que uno tiene que entender si o si.
+
+[1437.57s --> 1449.53s]  SPEAKER_01:
+Gracias por la respuesta, ya queda poco para esto, quedan dos preguntas y voy a proceder con la penúltima pregunta que dice ¿Cómo valoran ustedes este proceso de graduación?
+
+[1449.55s --> 1455.69s]  SPEAKER_01:
+¿Para ustedes se considera más práctico, más útil una tesis, una investigación?
+
+[1456.50s --> 1458.15s]  SPEAKER_01:
+o un proyecto con una empresa?
+
+[1459.28s --> 1459.98s]  SPEAKER_01:
+Esa es la pregunta.
+
+[1466.35s --> 1488.93s]  SPEAKER_03:
+Bueno, aquí... sí, yo creo que el proyecto con una empresa en principio podría ser deseable, sobre todo si es un magister profesional, como ha aplicado, pero sí tiene algunas complejidades en que a veces, bueno, no tienes dónde hacerlo, en qué empresa, o sea, esa parte ya es como que...
+
+[1489.85s --> 1498.57s]  SPEAKER_03:
+O sea, sería interesante que la universidad te guiara un poco, te ofreciera eso, te ofreciera dónde insertarte por ahí, y entiendo que eso es bien difícil también.
+
+[1499.95s --> 1516.39s]  SPEAKER_03:
+Entonces, a veces uno también está trabajando y en la empresa de uno, uno podría hacer un proyecto, pero eso también obedece mucho a las realidades de cada persona, en qué empresa trabajas, si es una empresa chica, mediana, grande, si hay un buen proyecto o no para realizar en esto, puede ser que sí o que no.
+
+[1517.34s --> 1518.36s]  SPEAKER_03:
+Desde ese punto de vista,
+
+[1520.60s --> 1537.32s]  SPEAKER_03:
+No sé si podría quedar así como flexible, pero a veces el trabajo académico es un poco más flexible, valga la redundancia, en el sentido que tú ya puedes elegir tu propio tema que te interese, y no dependes tanto de que te acojan en una empresa.
+
+[1537.79s --> 1548.91s]  SPEAKER_03:
+Entonces, creo que podrían estar las dos instancias, y quien puede aprovecharla en una empresa, bien, y quien no se retrase porque no encuentra una empresa.
+
+[1550.44s --> 1550.72s]  SPEAKER_01:
+Gracias.
+
+[1551.88s --> 1552.34s]  SPEAKER_01:
+¿Leonardo?
+
+[1557.70s --> 1562.31s]  SPEAKER_04:
+Yo, en lo personal, prefiero un proyecto.
+
+[1562.67s --> 1564.35s]  SPEAKER_04:
+Eso.
+
+[1568.95s --> 1569.33s]  SPEAKER_01:
+Gracias.
+
+[1569.35s --> 1570.93s]  SPEAKER_01:
+¿Matías?
+
+[1570.95s --> 1575.21s]  SPEAKER_02:
+¿Me podría repetir la pregunta, por favor?
+
+[1575.90s --> 1579.36s]  SPEAKER_01:
+¿Cómo valoran ustedes el proceso de graduación?
+
+[1579.38s --> 1585.26s]  SPEAKER_01:
+¿Como si es un proyecto, una tesis, o un vínculo con una empresa?
+
+[1585.28s --> 1588.35s]  SPEAKER_01:
+¿Cómo valoran ustedes ese proceso?
+
+[1590.29s --> 1594.53s]  SPEAKER_02:
+¿El proceso en el que uno está titulándose del diploma?
+
+[1594.57s --> 1597.27s]  SPEAKER_01:
+Exactamente, el proceso de graduación como para un magista.
+
+[1599.41s --> 1600.07s]  SPEAKER_02:
+Me parece bueno.
+
+[1601.07s --> 1602.17s]  SPEAKER_02:
+¿Ordenado igual?
+
+[1602.91s --> 1615.21s]  SPEAKER_02:
+Me parece que igual va por la línea de cómo poder graduarse de una carrera normalmente, como antes, en su punto profesional, por así decir.
+
+[1619.41s --> 1626.06s]  SPEAKER_02:
+Me parece que igual el hecho de trabajar con empresas en el diplomado da la oportunidad de poder abrir
+
+[1628.71s --> 1635.44s]  SPEAKER_02:
+el paso a que uno pueda insertarse desde un ámbito más privado a este tipo de empleos.
+
+[1643.61s --> 1649.63s]  SPEAKER_05:
+Yo la pregunto si es orientado al magisterio.
+
+[1649.65s --> 1652.85s]  SPEAKER_05:
+¿Es como su apreciación personal?
+
+[1652.87s --> 1660.05s]  SPEAKER_01:
+¿Cómo perciben ustedes que sería más valioso para ustedes un proceso de graduación de magisterio?
+
+[1660.07s --> 1664.11s]  SPEAKER_05:
+¿De magisterio, entonces?
+
+[1664.15s --> 1672.15s]  SPEAKER_05:
+Aquí es lo que decía inicialmente, un magisterio a veces sea un fútbol profesional, industria o academia, que es ciencia o ciencia exacta
+
+[1672.91s --> 1676.77s]  SPEAKER_05:
+Yo creo que las dos componentes deben convivir de alguna manera en el programa.
+
+[1677.37s --> 1680.13s]  SPEAKER_05:
+Ahora, eso puede salir bien o puede salir muy mal.
+
+[1680.19s --> 1681.19s]  SPEAKER_05:
+Es horrible.
+
+[1681.21s --> 1686.03s]  SPEAKER_05:
+Creo que para el año más, no me interesa regalar mis pulmones a una empresa.
+
+[1686.37s --> 1699.10s]  SPEAKER_05:
+Yo ya trabajo en una empresa, podría participar en un proyecto de inteligencia artificial, y podría ser parte de un proyecto que convalía las dos cosas, universidad y trabajo.
+
+[1699.90s --> 1702.42s]  SPEAKER_05:
+porque después las puras no tienen mucho sentido.
+
+[1704.18s --> 1714.25s]  SPEAKER_05:
+Tiene que haber un balance, que sea algo riguroso, flexible en el sistema, riguroso como lo exige la academia, y útil para poder aplicarlo en la industria.
+
+[1714.81s --> 1718.74s]  SPEAKER_05:
+Tendría que ser un proyecto, una investigación aplicada.
+
+[1718.76s --> 1719.72s]  SPEAKER_05:
+Gracias por la respuesta.
+
+[1719.74s --> 1722.50s]  SPEAKER_01:
+¿Y Cristian?
+
+[1725.31s --> 1730.89s]  SPEAKER_00:
+Bueno, yo encuentro que el proyecto es buena idea, pero también la investigación también es buena.
+
+[1730.93s --> 1734.62s]  SPEAKER_00:
+Yo creo que como que si pudieran elegir yo creo, pero igual es complejo eso.
+
+[1735.24s --> 1742.84s]  SPEAKER_00:
+Porque al menos, me pasó que en el diplomado, al menos tuvimos que hacer como un proyecto y tuvimos que tomar datos de empresas.
+
+[1743.48s --> 1749.62s]  SPEAKER_00:
+Y al menos, yo encontré bueno el proyecto, pero me dio tedioso el tema de conseguir datos como de empresas, porque al final igual es como un...
+
+[1750.46s --> 1774.65s]  SPEAKER_00:
+es como decir, la empresa no te quiere dar datos, vos tenés que inventarlo y es como más difícil y la investigación es más compleja pero no te encierra como al hecho de encerrarte como en conseguir datos, conseguir un lugar para hacer el proyecto yo creo que me encierra como uno de esos dos, como proyecto y investigación, estaría bueno
+
+[1776.93s --> 1794.93s]  SPEAKER_01:
+Muchas gracias y ahora la última pregunta es ¿Qué tendría que ser distinto en este programa de Magister para que en cinco años más sea como una referencia de inteligencia artificial aplicada y además agregar el valor de que provenga desde la Universidad de Chile?
+
+[1801.09s --> 1804.15s]  SPEAKER_00:
+Bueno, es una pregunta difícil, Ivar.
+
+[1804.85s --> 1808.49s]  SPEAKER_00:
+Yo creo que debe ser la calidad de los docentes, lo que enseñan.
+
+[1810.13s --> 1823.58s]  SPEAKER_00:
+Más que todo, lo que te enseñan puede aportar a la sociedad o a la empresa, porque al final la gente empieza a ver el curso como un buen curso, porque al final alguien que salió de allá
+
+[1825.80s --> 1833.81s]  SPEAKER_00:
+está como... no sé, pues aprendió harto y ejerce eso dentro de proyectos de una empresa o como gente como tal.
+
+[1834.59s --> 1842.10s]  SPEAKER_00:
+Yo creo que pues es como la calidad docente más que todo, como el que puede ayudar a eso, elegir como buenos docentes del área y...
+
+[1844.14s --> 1857.83s]  SPEAKER_00:
+y que tengan una buena metodología de enseñanza y de cómo plasmar también lo que enseñaron al alumno para que el alumno pueda demostrar cómo lo que aprendió en verdad está bien, como un proyecto bien hecho.
+
+[1859.05s --> 1868.70s]  SPEAKER_01:
+Y eso yo creo.
+
+[1868.72s --> 1870.28s]  SPEAKER_04:
+Gracias.
+
+[1870.32s --> 1870.64s]  SPEAKER_04:
+¿Leonardo?
+
+[1875.85s --> 1893.48s]  SPEAKER_04:
+que tenga una buena reputación los académicos, que dentro de la marea uno pueda visualizar tanto la parte teórica, que sea contundente, pero también la parte práctica.
+
+[1897.38s --> 1901.53s]  SPEAKER_04:
+Buscar que no abarcar mucho para
+
+[1902.78s --> 1903.60s]  SPEAKER_04:
+para no aprender nada.
+
+[1904.20s --> 1913.26s]  SPEAKER_04:
+Prefiero, claro, que podamos tener como cierta rama que uno pueda elegir y pueda, ok, yo me quería ir por este camino y sé que eso lo voy a aprender bien.
+
+[1913.92s --> 1921.95s]  SPEAKER_04:
+O sea, de abarcar mucho y no... y quizás salir con la sensación de que no aprendí nada.
+
+[1921.97s --> 1922.23s]  SPEAKER_04:
+Gracias.
+
+[1922.25s --> 1924.31s]  SPEAKER_04:
+¿Matías?
+
+[1928.97s --> 1945.12s]  SPEAKER_02:
+Bueno, yo opino que la calidad de docente de la Universidad de Chile es una de las mejores del país y me parece que es súper importante, pero me parece que no va a ser como lo que vaya a faltar como en un magistro.
+
+[1945.70s --> 1954.55s]  SPEAKER_02:
+Y bueno, teniendo en cuenta como ya cinco años pensando a futuro, me parece que es súper importante poder aplicar
+
+[1954.85s --> 1961.11s]  SPEAKER_05:
+lo que son estas metodologías de estudio de estadística para las políticas públicas.
+
+[1961.17s --> 1983.48s]  SPEAKER_02:
+Dentro de mi perspectiva personal, porque me parece que la inteligencia artificial está a portas de poder revolucionar los índoles sociales que estamos viviendo hoy en día, por ejemplo, en términos de poder entender mejores cosas en la vía pública, poder comprender
+
+[1984.64s --> 1998.72s]  SPEAKER_02:
+La inteligencia artificial ayuda a que personas que tengan discapacidades visuales, por ejemplo, en la calle puedan entender mejor lo que está ocurriendo.
+
+[1999.41s --> 2015.45s]  SPEAKER_02:
+siento que en algún momento de nuestra vida se va a aplicar inteligencia artificial en políticas públicas y en algún punto esto se tiene que conversar como en los mismos cursos en los que uno está
+
+[2016.97s --> 2038.31s]  SPEAKER_02:
+instruyendo este tipo de metodologías, entonces siento que el hecho de aplicar esta programación va de la mano con poder ayudar hacia personas que están con algún tipo de discapacidad dentro de las políticas públicas, como que eso me parece muy importante.
+
+[2038.91s --> 2040.03s]  SPEAKER_01:
+Bien, gracias.
+
+[2041.25s --> 2041.55s]  SPEAKER_01:
+Oreji.
+
+[2046.07s --> 2046.39s]  SPEAKER_05:
+Buenas.
+
+[2046.69s --> 2065.51s]  SPEAKER_05:
+Estaba pensando, mira, la institución de Porfiria tiene un prestigio, la calidad docente, yo sé por qué lo mencionan, quizás por la experiencia pasada en el diplomado, hubo de todo, muy buenos profesores, y se notaba la diferencia con otros profesores.
+
+[2066.51s --> 2072.03s]  SPEAKER_05:
+Voy a dejar de esa manera para que todos me entiendan de qué estoy diciendo.
+
+[2072.07s --> 2073.39s]  SPEAKER_05:
+Respecto a la maya, lo que creo que
+
+[2074.13s --> 2076.51s]  SPEAKER_05:
+La malla es lo fundamental.
+
+[2077.25s --> 2085.95s]  SPEAKER_05:
+Obviamente se acompaña a los profesores, pero es lo más atractivo, lo más... Van a convivir los dos, pero digamos que... Voy a enfocarme en la malla ahora.
+
+[2085.97s --> 2087.94s]  SPEAKER_05:
+La malla tiene que tener lo que me será.
+
+[2089.08s --> 2089.90s]  SPEAKER_05:
+Por ejemplo, semestre 1...
+
+[2091.10s --> 2095.71s]  SPEAKER_05:
+estadística, estadística, machine learning y deep learning, por ejemplo.
+
+[2096.21s --> 2108.26s]  SPEAKER_05:
+Segundo semestre, inteligencia artificial generativa, computación evolutiva, inventando, no sé, algún electivo.
+
+[2110.02s --> 2114.70s]  SPEAKER_05:
+Y algún proyecto como opcional, bueno, el cuarto semestre, el tercer semestre, ahí
+
+[2116.68s --> 2129.65s]  SPEAKER_05:
+metaletero del Ramos MAF, y hacemos el seminario de TES, el seminario de proyectos, y a los dos semestres se presenta el proyecto de investigación.
+
+[2129.67s --> 2134.93s]  SPEAKER_03:
+Ese flujo tradicional es el que a mí me interesaría ver en el mundo.
+
+[2136.59s --> 2138.72s]  SPEAKER_05:
+en el magister.
+
+[2139.22s --> 2143.72s]  SPEAKER_05:
+Y para poder diferenciarse de los otros, tienen que tener cosas atractivas que lo diferencien.
+
+[2144.38s --> 2155.61s]  SPEAKER_05:
+Tienen que tener lo mismo, la base, pero componente, como les mencionaba, si ya está aplicada astronomía, medicina, alergía, química, que haya esas vertientes para poder investigar.
+
+[2156.43s --> 2162.39s]  SPEAKER_05:
+El magister te ofrece esta herramienta y tienes estos temas para poder aplicarlo en esta otra industria.
+
+[2163.46s --> 2169.70s]  SPEAKER_05:
+Porque si no, vamos a terminar todos trabajando donde mismo, en el banco o, no sé, en seguro.
+
+[2170.04s --> 2174.05s]  SPEAKER_05:
+La mayoría de mis amigos terminamos trabajando ahí.
+
+[2174.07s --> 2180.61s]  SPEAKER_05:
+Entonces la idea es poder ampliar el abanico de conocimiento.
+
+[2181.15s --> 2181.53s]  SPEAKER_01:
+Gracias.
+
+[2181.55s --> 2182.45s]  SPEAKER_01:
+¿Y Arturo?
+
+[2187.25s --> 2191.23s]  SPEAKER_03:
+Bueno, escuchando un poco a los compañeros, se me ocurre un poco lo siguiente.
+
+[2191.31s --> 2198.54s]  SPEAKER_03:
+Yo tengo la idea de que, por ejemplo, en la estadística, hay muchas cosas que uno tuvo que haber aprendido de mucho más atrás.
+
+[2199.00s --> 2201.35s]  SPEAKER_03:
+Incluso yo me diría, incluso a la incidencia media.
+
+[2202.25s --> 2211.16s]  SPEAKER_03:
+este tema escolar debiese ser más sólido en la parte que uno sale del colegio y después en la carrera pregrada debiese ser muy sólido.
+
+[2211.66s --> 2217.10s]  SPEAKER_03:
+Entonces, uno debe salir con conocimientos estadísticos sólidos ya de la carrera pregrada.
+
+[2217.14s --> 2222.35s]  SPEAKER_03:
+Por lo tanto, ya en un nivel de magíster eso se da un poco por entendido.
+
+[2223.37s --> 2232.37s]  SPEAKER_03:
+porque el magister de todas maneras en general dura dos años y es una especialización, así lo entiendo yo, en un cierto tema, entonces no te podéis abarcar tantos temas.
+
+[2232.95s --> 2248.18s]  SPEAKER_03:
+Ahora, lo que se me ocurre que podría hacer, porque evidentemente que hay mucha realidad en Chile, educacional y todo, es que a lo mejor podrían darte como un listado de cursos que tú pudieras hacer online más barato o incluso gratuito
+
+[2249.64s --> 2264.61s]  SPEAKER_03:
+donde tú pudieras preparar, no sé, programación en Python, estadística, bases de datos, y entonces tú te hagan una entrevista y tú puedas decir si sabes eso y si no lo sabes también, puedas aprobar esos cursos y llegar con eso como
+
+[2265.78s --> 2273.94s]  SPEAKER_03:
+como preaprobado para entrar al programa, y así el programa podría ir más como entre comillas tres cucharadas a la papa a lo que tenga que ir.
+
+[2274.66s --> 2282.80s]  SPEAKER_03:
+Ahora, respecto un poco del enfoque y la pregunta de cómo diferenciarlo a cinco años más, claro, eso es como el santo grano, una cosa muy difícil.
+
+[2284.44s --> 2291.80s]  SPEAKER_03:
+Este tema de la inteligencia artificial está cambiando mucho, entonces evidentemente que el programa se tiene que mantener muy actualizado, pero yo creo que también,
+
+[2292.94s --> 2301.52s]  SPEAKER_03:
+por aquí me voy por la misma idea, un poco de que la gente en general no tiene tan buena base, la gran mayoría a lo mejor mucha gente no sabe investigar
+
+[2303.23s --> 2322.81s]  SPEAKER_03:
+Entonces, yo creo que para producir alto impacto, la gente que salga de este programa tiene que haber creado unos proyectos de memoria, de títulos, que hayan tenido algún impacto, ya sea en la industria, no sé si te va a alcanzar para hacer un gran impacto en la investigación, pero por lo menos si es un magista profesional en la industria,
+
+[2323.27s --> 2333.68s]  SPEAKER_03:
+Y a lo mejor ahí sí que los profesores, la calidad académica de los profesores de la Universidad de Chile está más o menos comprobada.
+
+[2334.40s --> 2342.99s]  SPEAKER_03:
+Ellos sí tienen harta a lo mejor temas de investigación, podrían ayudarte un poco más en eso, de que te ofrezcan más temas de investigación.
+
+[2343.70s --> 2358.93s]  SPEAKER_03:
+que sean relevantes, a lo mejor a los mejores alumnos, qué sé yo, para que pudiese ser de mayor impacto a la persona que sale de ahí, y eso con el boca a boca después puede mejorar un poco la calidad reputacional del programa.
+
+[2359.59s --> 2373.04s]  SPEAKER_03:
+El programa también tiene que ser probablemente exigente para que para que tenga una gran reputación, si no, si se enfoca mucho en qué puede entrar cualquier persona, no, por ahí yo creo que no va la cosa.
+
+[2374.25s --> 2392.52s]  SPEAKER_01:
+perfecto muchas gracias por sus respuestas y esto ha sido el focus group ahora le pediré una rápida encuesta que se ingresen a esta página menti.com que le envíen al chat e ingresen el código para acceder a la encuesta por favor
+
+[2399.65s --> 2408.46s]  SPEAKER_03:
+Rodrigo, de todas maneras yo te quería dar la posibilidad de hacerte una pregunta que yo estoy un poco perdido.
+
+[2408.54s --> 2413.14s]  SPEAKER_03:
+¿Este magíster de inteligencia artificial, de qué facultad sería?
+
+[2413.22s --> 2414.65s]  SPEAKER_03:
+¿De cuándo sería?
+
+[2415.43s --> 2416.97s]  SPEAKER_03:
+Como que me pierdo ahí un poco.
+
+[2416.99s --> 2423.17s]  SPEAKER_01:
+Las características del magíster está a cargo de la iniciativa de datos e inteligencia artificial, que es un departamento que reúne
+
+[2424.58s --> 2433.51s]  SPEAKER_01:
+otros cuatro departamentos que es Ingeniería Industrial, Ingeniería Matemática, Ingeniería Eléctrica y Departamento de Ciencias de la Computación.
+
+[2433.99s --> 2438.90s]  SPEAKER_01:
+Entonces habría como estos cuatro departamentos que están a cargo de este magista.
+
+[2440.28s --> 2445.67s]  SPEAKER_03:
+Y, disculpa, ¿sería vespertino o sería como este magíster en Data Science que es académico?
+
+[2445.69s --> 2455.32s]  SPEAKER_01:
+Estamos evaluando, por eso estamos haciendo estas preguntas, pero principalmente estamos viendo una opción de noche, así como para que se ajuste a los trabajos.
+
+[2455.38s --> 2457.54s]  SPEAKER_05:
+Perfecto.
+
+[2458.32s --> 2462.86s]  SPEAKER_01:
+Entonces, para realizar la encuesta, falta uno.
+
+[2469.65s --> 2470.89s]  SPEAKER_01:
+¿Me avisan cuándo están todos?
+
+[2470.91s --> 2496.67s]  SPEAKER_01:
+Yo estoy de acá esperando Falta uno solamente, aquí veo cuatro de cinco Tengo un segundo Entonces ahí pueden responder la pregunta
+
+[2508.96s --> 2511.92s]  SPEAKER_02:
+Disculpa, ¿qué es lo que tiene que aparecer en la pantalla?
+
+[2511.94s --> 2525.52s]  SPEAKER_02:
+Aparece una lista de preguntas, y tú apretas submit Me dice percepción sobre magisterio de inteligencia artificial, pero nada más Nada más, aparece así como la pregunta... Ah, ahí sí, ahora sí, ahí está
+
+[2543.29s --> 2544.87s]  SPEAKER_03:
+Era una sola pregunta, ¿no es cierto?
+
+[2544.89s --> 2546.11s]  SPEAKER_01:
+Sí, vamos por la siguiente.
+
+[2548.13s --> 2553.01s]  SPEAKER_03:
+Ah, y me tengo que quedar ahí y todo el roto.
+
+[2553.25s --> 2555.33s]  SPEAKER_01:
+Sí, estoy cambiando la página.
+
+[2556.35s --> 2556.77s]  SPEAKER_03:
+Perfecto.
+
+[2601.07s --> 2603.22s]  SPEAKER_01:
+Siguiente pregunta Siguiente pregunta
+
+[2644.09s --> 2658.30s]  SPEAKER_01:
+Siguiente pregunta Siguiente pregunta
+
+[2674.87s --> 2694.25s]  SPEAKER_01:
+siguiente pregunta y con eso estaríamos con la última pregunta
+
+[2700.61s --> 2707.36s]  SPEAKER_01:
+Así que muchas gracias por asistir a este Focus y los resultados se los comentaré apenas estén listos.

@@ -1,0 +1,494 @@
+[0.31s --> 0.89s]  SPEAKER_00:
+Estaríamos.
+
+[1.65s --> 2.83s]  SPEAKER_00:
+Muy buenos días, Carlos.
+
+[3.39s --> 11.10s]  SPEAKER_00:
+Hoy día te haré una entrevista en contexto de la creación del Magíster en Inteligencia Artificial de la Universidad de Chile.
+
+[11.98s --> 19.88s]  SPEAKER_00:
+Y en primer lugar, tú como un actor revelante de la industria, me gustaría conocer tu perspectiva sobre la incorporación de estos estudiantes.
+
+[21.23s --> 48.67s]  SPEAKER_00:
+y en primer lugar me gustaría que nos contaras un poco acerca de la industria, dónde estás y tu cargo antes de comenzar con las preguntas ok bueno yo estoy en la industria TI, llamémoslo así somos una empresa que tiene 33 años, va a cumplir 34 años
+
+[51.63s --> 54.90s]  SPEAKER_01:
+fundamentalmente orientada a tres tipos de servicios.
+
+[57.82s --> 69.44s]  SPEAKER_01:
+Todo lo que es staffing de profesionales, proyectos para clientes, y también damos servicio a través de productos nuestros como servicio SaaS.
+
+[70.12s --> 74.23s]  SPEAKER_01:
+Y somos alrededor de 110 personas que trabajan en la organización.
+
+[75.53s --> 78.57s]  SPEAKER_01:
+Y nuestro tipo de clientes fundamentalmente son grandes empresas,
+
+[79.94s --> 86.87s]  SPEAKER_01:
+del mundo financiero, sean estos bancas, seguros, FPs, y el sector salud como clínicas.
+
+[87.51s --> 89.69s]  SPEAKER_01:
+Ese es nuestro foco principal de empresas.
+
+[90.83s --> 95.91s]  SPEAKER_00:
+Perfecto, como un perfil multidisciplinario dentro del TEI.
+
+[96.91s --> 97.97s]  SPEAKER_00:
+Sí.
+
+[97.99s --> 106.54s]  SPEAKER_00:
+Entonces ahí comenzando directamente con la primera pregunta, es que si un estudiante tuviera un perfil profesional de IA,
+
+[108.81s --> 111.03s]  SPEAKER_00:
+¿Qué busca que tenga ese perfil?
+
+[111.05s --> 119.45s]  SPEAKER_00:
+¿Es recurrente encontrar profesionales con formación avanzada en IA en este contexto?
+
+[120.69s --> 121.77s]  SPEAKER_01:
+No, no es recurrente.
+
+[124.88s --> 131.66s]  SPEAKER_01:
+Lo que pasa es que el tema de IA también está bien chaqueteado.
+
+[133.64s --> 151.85s]  SPEAKER_01:
+porque alguien que habla de IA o siente que sabe IA puede ir desde un buen manejo de un chat GPT o algo así, hasta un tipo que es capaz de construir y desarrollar agentes propios para que le ayuden en las diversas temáticas que necesita.
+
+[153.35s --> 160.31s]  SPEAKER_01:
+Y por eso, entre medio, hay una cantidad no menor de herramientas o servicios que se dan en el mundo de IA.
+
+[161.68s --> 166.23s]  SPEAKER_01:
+Por el lado más conceptual también, ¿para qué podría servir?
+
+[166.29s --> 171.45s]  SPEAKER_01:
+Más allá del uso personal, el IA en organizaciones y todo eso, creo que aún es más pobre.
+
+[171.49s --> 183.58s]  SPEAKER_01:
+Creo que aún hay... Mira, como yo soy viejo y llevo harto año en esta industria, me acordé del boom de internet.
+
+[186.18s --> 214.96s]  SPEAKER_01:
+y era así, aparecían empresas y personas y servicios que te ofrecían que todo podía resolverse por internet y cosas que era todo sencillo, era fácil y que ahorraba mucha plata y se fue decantando y hubo una burbuja que explotó y finalmente fueron quedando las personas y los servicios y todo que entendían más en profundidad cómo llevar plataformas o los servicios de los clientes
+
+[216.00s --> 221.77s]  SPEAKER_01:
+a plataformas de internet, pero con una mirada mucho más integral de todo un proceso operacional asociado.
+
+[222.07s --> 226.03s]  SPEAKER_01:
+Entonces, hoy día siento que pasa más o menos lo mismo, se habla mucho.
+
+[226.11s --> 241.10s]  SPEAKER_01:
+El otro día fui a un seminario donde había medianos empresarios y la verdad, el desconocimiento de hacia dónde iba la inteligencia artificial y para qué les podía servir, era brutalmente bajo.
+
+[242.20s --> 244.73s]  SPEAKER_01:
+Ellos veían casi como el chap GPT como la herramienta.
+
+[245.78s --> 252.52s]  SPEAKER_01:
+y yo los miraba con cara de decir, chula, está difícil que viviendo en este mundo.
+
+[253.80s --> 268.41s]  SPEAKER_01:
+La preocupación de la gente de empresa y todo en general es su día a día, entonces todo esto lo ven todavía muy lejano y hay poca gente experta que de verdad se meta y hable en serio e implementa en serio cosas que le sirvan.
+
+[268.49s --> 275.25s]  SPEAKER_00:
+Y siguiendo esa misma línea, ¿qué tanto valoran ustedes que en su organización uno de sus integrantes decida cursar un magíster?
+
+[278.04s --> 279.98s]  SPEAKER_00:
+para la organización de inteligencia artificial, por supuesto.
+
+[280.02s --> 289.28s]  SPEAKER_01:
+Tendría que entender, o sea, primero me parece bien que decían estudiar y perfeccionarse, creo que esa es una primera respuesta.
+
+[289.70s --> 303.19s]  SPEAKER_01:
+Segundo, entender bien cuál es el tipo de magisteria donde está enfocado, que podría ser útil o no para nuestra organización.
+
+[305.25s --> 305.41s]  SPEAKER_01:
+Ahí
+
+[307.00s --> 312.94s]  SPEAKER_01:
+Podría un poco... Nosotros estamos en ese camino.
+
+[313.76s --> 319.25s]  SPEAKER_01:
+Estamos en ese camino bien metido, entonces tendría que ver bien...
+
+[319.26s --> 329.27s]  SPEAKER_00:
+Entonces, siguiendo ese camino, bajo sus consideraciones, ¿qué debería ofrecer un programa para que usted lo recomendara a alguien de su equipo, principalmente?
+
+[332.23s --> 334.15s]  SPEAKER_01:
+Yo creo que lo que debería...
+
+[338.40s --> 344.39s]  SPEAKER_01:
+Hay dos tipos de personas que nosotros vemos en el futuro que van a ser fundamentales en este mundo.
+
+[346.81s --> 364.03s]  SPEAKER_01:
+Primero, personas que vean y entiendan la IA y su potencial como una forma de aplicarlo en la organización, o sea, muy conectados con el negocio y cómo esto va a ayudar a su negocio, ya sea en capacity, ya sea en
+
+[365.51s --> 376.44s]  SPEAKER_01:
+ya sea en oferta de servicio, en velocidad, en todas las condiciones que podría darle la inteligencia artificial en el fondo para adaptarse y ser una empresa competitiva.
+
+[376.64s --> 388.39s]  SPEAKER_01:
+Ese es un perfil, que no es un perfil tan técnico, que es un perfil que entiende la IA, que entiende su alcance, pero que tiene una mirada de cómo esto sirve para el negocio.
+
+[390.70s --> 409.02s]  SPEAKER_01:
+El otro perfil es el perfil de que entiende la IA ya más en profundidad, tiene distinciones sobre esto y es capaz de armar modelos y armar agentes o incluso MOE o grupos de agentes en el fondo para prestar servicios y eso meterlo dentro de las organizaciones.
+
+[410.10s --> 419.04s]  SPEAKER_01:
+Y ya un rol un poco más técnico y mucho más profundo de cómo usar la IA y cómo aprovecharla y cómo descartar también lo que no sirve.
+
+[420.17s --> 421.13s]  SPEAKER_00:
+Perfecto, gracias.
+
+[421.71s --> 433.28s]  SPEAKER_00:
+Y ahí, siguiendo esta misma línea, ¿existe algún factor diferenciador que has podido percibir dentro de un estudiante que provenga desde la Universidad de Chile, de la Facultad de Ciencias Físicas o Matemáticas, contra el resto?
+
+[441.94s --> 446.02s]  SPEAKER_01:
+Yo creo que lo que diferencia a los estudiantes de la Universidad de Chile
+
+[448.12s --> 457.42s]  SPEAKER_01:
+es fundamentalmente que tienen una disciplina de investigación y de profundización en temas mucho mayor que el promedio del resto de la universidad.
+
+[458.78s --> 463.63s]  SPEAKER_01:
+Tienen una capacidad de meterse, entender, buscar.
+
+[464.07s --> 471.89s]  SPEAKER_01:
+En el fondo son más curiosos y muy motivados a entender bien lo que usan.
+
+[472.45s --> 475.04s]  SPEAKER_01:
+A veces es bueno, a veces no es tan bueno.
+
+[476.51s --> 479.17s]  SPEAKER_01:
+Depende en cuál de estos dos roles tú lo coloques.
+
+[480.15s --> 490.82s]  SPEAKER_01:
+Si lo colocas más orientado al negocio o mucho más orientado a la construcción e implementación de arquitectura y servicios que sirvan para el negocio.
+
+[491.52s --> 493.78s]  SPEAKER_01:
+En ese segundo espacio lo veo muy fuerte.
+
+[494.60s --> 499.59s]  SPEAKER_01:
+Hay gente que le gusta mucho entender las cosas.
+
+[500.17s --> 507.43s]  SPEAKER_01:
+y aprenderlas al hueso, más que saber usarlas para otros fines.
+
+[507.49s --> 522.44s]  SPEAKER_00:
+Entonces está esta diferenciación como técnica dentro del estudiante y ahí entra la pregunta, es bajo su perspectiva, ¿prefiere un candidato que tenga mayor formación teórica o una mayor formación práctica?
+
+[526.28s --> 529.10s]  SPEAKER_01:
+En volumen, porque ambos son necesarios.
+
+[530.93s --> 538.25s]  SPEAKER_01:
+pero en volumen creo que van a ser más relevantes los que vayan más a la ingeniería aplicada.
+
+[539.21s --> 543.97s]  SPEAKER_01:
+Creo que ese grupo es el que va a hacer que esto pase en las organizaciones.
+
+[545.67s --> 559.92s]  SPEAKER_00:
+Y hay otra pregunta, si ha tenido una experiencia de un estudiante, un empleado que transite, pase a una educación de magíster, ¿cómo puede diferenciar o observar el impacto que tiene la educación dentro de su organización?
+
+[563.74s --> 576.43s]  SPEAKER_01:
+O sea, tiene un impacto alto porque formaliza un poco, le ayuda a formalizar y conceptualizar mejor el aprendizaje de herramientas y un entendimiento mayor de poder generar soluciones.
+
+[578.55s --> 587.64s]  SPEAKER_01:
+Creo que ese es el mayor valor que genera que en el fondo una persona sin el magíster
+
+[594.39s --> 602.59s]  SPEAKER_01:
+en esa parte de las universidades logran que el tipo entienda lo que sabe mucho mejor y lo puede aplicar mucho mejor, porque generalmente saben cosas.
+
+[602.61s --> 610.57s]  SPEAKER_01:
+Generalmente la gente que se mete es porque le gusta investigar, le gusta entender, le gusta conceptualizar y le falta algo que le formalice eso.
+
+[612.17s --> 622.39s]  SPEAKER_01:
+Yo creo que eso ayuda en estos programas de darle un entendimiento un poco más amplio y mucho más académico y mucho más formal a los aprendizajes que han tenido y los desafíos.
+
+[624.22s --> 638.76s]  SPEAKER_00:
+Y ahí, continuando desde la perspectiva de su organización, ¿ustedes tienen como apoyos o políticas de apoyos para que sus trabajadores estudien o al menos puedan aplicar estudios mientras trabajan?
+
+[641.48s --> 651.00s]  SPEAKER_01:
+Lo hemos hecho, no tanto, sí hemos apoyado en ciertos roles, porque no todo el
+
+[651.83s --> 668.89s]  SPEAKER_01:
+No toda la gente le ve tampoco valor a ese crecimiento, o sea, hay mucha gente que es mucho más cortoplacista, hay plataformas como Platzio, Demi, que van a la parte técnica, a lo que requiero, a la herramienta que requiero hoy día, no mirando un crecimiento y un futuro.
+
+[669.93s --> 677.02s]  SPEAKER_01:
+No todo el mundo que yo conozco y veo se proyecta tanto en un crecimiento en esos espacios.
+
+[678.83s --> 681.77s]  SPEAKER_01:
+pero lo hemos hecho con diplomados, con más gente.
+
+[681.84s --> 690.22s]  SPEAKER_00:
+¿Y con esa experiencia ha tenido como casos en el cual se diferencia entre la educación online y la presencial?
+
+[691.44s --> 699.62s]  SPEAKER_00:
+Si es que hay alguna diferencia entre esos casos educativos, entre esas organizaciones.
+
+[699.68s --> 702.48s]  SPEAKER_01:
+O sea, desde el punto de vista técnico, no.
+
+[703.80s --> 708.54s]  SPEAKER_01:
+Desde el punto de vista integral, sí, porque a mí me pasa, yo soy
+
+[710.60s --> 738.47s]  SPEAKER_01:
+un firme defensor de la presencialidad, también por mi edad, pero creo que se enriquece mucho el compartir con otros y el tener discusiones extra en el ramo, en el café, después ir a tomarse una cerveza o algo y conversar lo que pasó en la clase, las perspectivas vienen de industrias distintas, se enriquece mucho más el aprendizaje.
+
+[739.54s --> 744.43s]  SPEAKER_01:
+desde el punto de vista de ampliar la mente de las posibilidades.
+
+[746.15s --> 759.16s]  SPEAKER_01:
+La otra, yo me conecto y además me conecto y a veces, si estoy en la pega medio apurado, estoy conectado en la clase, pero además estoy trabajando en la pantalla en otra cosa, terminando una tarea, terminando una cosa, y no me concepto.
+
+[759.60s --> 764.66s]  SPEAKER_01:
+En el otro, como que se forma ese concepto de voy a estudiar.
+
+[766.01s --> 766.99s]  SPEAKER_01:
+El online es
+
+[767.68s --> 786.98s]  SPEAKER_01:
+Pucha, tengo un webinar, tengo esto, estoy viendo un partido de fútbol, y me doy un TI, y estoy jugando, y estoy viendo una serie anime, y por otro lado estoy escuchando un K-pop, y estoy, no sé, la capacidad de concentrarse, la capacidad de poder discutir, baja.
+
+[787.36s --> 796.74s]  SPEAKER_01:
+Y además en el mundo TI son medios antisociales, entonces creo que es bueno ir a un espacio donde estén más obligados a socializar, creo que lo hace bien.
+
+[797.59s --> 798.07s]  SPEAKER_00:
+Perfecto.
+
+[798.73s --> 808.26s]  SPEAKER_00:
+Y así como siguiendo como los espacios físicos, ¿le ha tocado enfrentarse como un estudiante o algún integrante de su organización que traiga redes a su organización?
+
+[810.18s --> 813.14s]  SPEAKER_00:
+Sí.
+
+[813.16s --> 823.99s]  SPEAKER_00:
+¿Y esas como esas redes que ingresan como que determinan algún tipo de desempeño de la persona que ingresa a su organización?
+
+[828.45s --> 833.85s]  SPEAKER_01:
+Sí, porque a ver, primero que nada nosotros somos empresa de servicio, entonces esas redes te generan posibilidades.
+
+[835.45s --> 851.88s]  SPEAKER_01:
+El hecho de que alguien te vea, que alguien de nuestra empresa es un tipo que le puede ayudar, que le puede prestar servicio, o al revés, genera un network importante de negocios, incluso técnicos en algunos.
+
+[852.60s --> 857.60s]  SPEAKER_01:
+Porque yo he visto que algunos mantienen contacto con sus compañeros y discuten cosas más técnicas,
+
+[858.48s --> 866.32s]  SPEAKER_01:
+en el fondo de una red que se puede mantener y que te puede ayudar.
+
+[866.56s --> 868.66s]  SPEAKER_00:
+Y ahora otra pregunta relacionada con la graduación.
+
+[868.68s --> 874.29s]  SPEAKER_00:
+¿A usted, al evaluar un candidato, le importa el tipo de trabajo que realizó en su tesis?
+
+[874.71s --> 882.03s]  SPEAKER_00:
+Por ejemplo, si se graduó haciendo una tesis, un trabajo de consultoría, algún proyecto aplicado, ¿es de relevancia?
+
+[890.28s --> 903.30s]  SPEAKER_01:
+En general no, porque creo que hoy día es muy libre las tesis.
+
+[903.34s --> 908.60s]  SPEAKER_01:
+Yo tengo el prejuicio y aquí a lo mejor lo podría incluso hacer medio de récord.
+
+[910.10s --> 919.70s]  SPEAKER_01:
+que muchos profesores usan a los alumnos para sus propios fines y los guían en el fondo a tesis que les sirven más a ellos que al alumno después en su laboral.
+
+[921.98s --> 930.06s]  SPEAKER_01:
+Mi hermano trabaja en universidades y lo veo con sus candidatos a doctores como...
+
+[930.08s --> 939.23s]  SPEAKER_01:
+Pero entonces, he visto algunos programas que tratan de que las tesis se conecten con el medio y que haya empresas en el fondo que
+
+[940.12s --> 958.73s]  SPEAKER_01:
+que se interesen en esa tesis, pero son programas más abiertos, pero si yo fuera alguien de mi empresa, la verdad es que probablemente la tesis no sea tan relevante para mi organización, que pueda elegir dentro de las posibilidades.
+
+[958.79s --> 961.17s]  SPEAKER_01:
+Es difícil que haya a ser un magister y alguien diga, ¿sabes qué?
+
+[961.82s --> 967.68s]  SPEAKER_01:
+Tenemos este dolor en Trebol y yo voy a ir a ser este magister, porque a lo mejor de ahí puedo sacar
+
+[968.61s --> 971.71s]  SPEAKER_00:
+por si le han pedido soluciones para este dolor.
+
+[971.79s --> 973.11s]  SPEAKER_00:
+No lo he visto.
+
+[973.25s --> 992.73s]  SPEAKER_00:
+Igual iba conectado a la siguiente pregunta, entonces me dice que dentro de la empresa no importa realmente como primordialmente el trabajo de graduación, pero sí es valioso que realice como una tesis académica que lo que lo permite como interiorizarse más profundamente algún problema.
+
+[993.80s --> 998.32s]  SPEAKER_00:
+¿No es que sea como requisito elevarlo al candidato, el tipo de trabajo?
+
+[998.46s --> 999.46s]  SPEAKER_01:
+No, no es requisito.
+
+[1001.24s --> 1022.63s]  SPEAKER_01:
+Creo que la disciplina investigativa, de aprendizaje que te da, la formalidad en un programa magista que es de alto rendimiento y de alta dificultad en el fondo, de alto estándar, mejora al profesional en su capacidad de análisis, en su capacidad de crítica, en su capacidad de proponer
+
+[1024.06s --> 1027.44s]  SPEAKER_01:
+Le sube un peldaño más que el pregrado.
+
+[1029.20s --> 1036.46s]  SPEAKER_00:
+Y en su organización, ¿están dispuestos que alguien aplique un proceso de grabación dentro de su organización?
+
+[1037.46s --> 1041.50s]  SPEAKER_00:
+Como del magisterio o cualquier campo relacionado con la inteligencia artificial.
+
+[1044.35s --> 1056.49s]  SPEAKER_01:
+O sea, de hecho, en nuestros campos hay un chico que está siendo un magisterio, vino y dijo, la tesis la quiero hacer con este producto, este servicio que tenemos, usarlo para... Y ahí va vinculado también nuestra siguiente pregunta.
+
+[1056.81s --> 1068.67s]  SPEAKER_01:
+Mientras se mantenga todo el tema de la propiedad intelectual y todo eso, claro, porque antiguamente en la universidad, en mi época, las tesis y todo, la propiedad intelectual era de la universidad.
+
+[1071.57s --> 1087.19s]  SPEAKER_01:
+Hoy en día creo que eso ha cambiado y se respeta en este caso que el usar cosas internas de una organización y además que pueden ser estratégicas se respeta que sean de la empresa.
+
+[1087.65s --> 1093.25s]  SPEAKER_00:
+Y ahí entonces, ¿qué condiciones tendría que tener un proyecto para que sea beneficioso para ambas partes?
+
+[1093.81s --> 1095.23s]  SPEAKER_00:
+Así como el estudiante y la organización.
+
+[1099.79s --> 1100.31s]  SPEAKER_01:
+Yo creo que
+
+[1105.73s --> 1135.02s]  SPEAKER_01:
+para que sea beneficioso para ambas partes que efectivamente tengo una rigurosidad técnica como desafío desde el punto de vista de que una universidad pueda evaluar a ese estudiante que los aprendizajes que tuvo efectivamente puede aplicarlo y por lo tanto pueda aprobársela y mantener el prestigio académico en el sentido de que si un estudiante es magistra desde la Universidad de Chile eso tiene un valor por la rigurosidad académica, por los criterios de evaluación,
+
+[1138.40s --> 1147.37s]  SPEAKER_01:
+Y por el lado de la empresa, que eso genere una aplicación o algo que genere un cambio y una mejora en la organización, en algún espacio.
+
+[1147.47s --> 1157.25s]  SPEAKER_00:
+¿Ya ha tenido experiencia de un caso real donde haya un impacto con un proyecto de este tipo dentro de una organización?
+
+[1160.19s --> 1164.10s]  SPEAKER_01:
+No a nivel de magistra, sí a nivel de diplomado en la Universidad de Chile.
+
+[1165.33s --> 1183.82s]  SPEAKER_01:
+chico acá hizo un diplomado hace años, que le regalamos, que era de datos y se metió en inteligencia artificial y hoy día lidera nuestra área de inteligencia artificial a través de los aprendizajes que tuvo y maneja harto el tema.
+
+[1183.88s --> 1193.14s]  SPEAKER_00:
+Entonces, siguiendo la siguiente ronda de preguntas, quería preguntar, ¿existe algún retorno dentro de su organización
+
+[1195.28s --> 1209.38s]  SPEAKER_00:
+con estos estudiantes que ingresan con Magister, un retorno tangible ya sea en producción o en algún tipo de actualización o lo que sea, cualquier impacto, sea como retorno.
+
+[1210.22s --> 1212.98s]  SPEAKER_01:
+Pero retorno para él o para la organización?
+
+[1214.55s --> 1215.31s]  SPEAKER_01:
+Para la organización.
+
+[1223.56s --> 1242.61s]  SPEAKER_01:
+O sea, efectivamente, si el dolor y el tipo de magíster o el tipo de posgrado que quiere hacer está alineado con un interés en el trabajo y en lo que nosotros hacemos, efectivamente eso lo va a poder implementar.
+
+[1242.67s --> 1252.91s]  SPEAKER_01:
+Y, por lo tanto, mirando desde el punto de vista de él, también va a ser exitoso y para la organización sí, porque va a provocar un cambio o le va a agregar valor a la organización de alguna forma.
+
+[1254.49s --> 1260.29s]  SPEAKER_01:
+Hemos visto casos que, por ejemplo, quiere hacer un magíster en robótica.
+
+[1260.31s --> 1266.37s]  SPEAKER_01:
+Y claro, nosotros no nos dedicamos a la robótica, ni lo tenemos en ningún plan.
+
+[1266.39s --> 1274.79s]  SPEAKER_01:
+Entonces, la verdad, yo eso lo miro casi como un hobby, desde el punto de vista, ¿cómo lo puede mirar la organización?
+
+[1275.37s --> 1277.99s]  SPEAKER_01:
+Podría ser en robótica, podría ser en cualquier cosa.
+
+[1280.57s --> 1283.07s]  SPEAKER_01:
+Hay cosas raras que pasan entre la gente que
+
+[1284.10s --> 1290.89s]  SPEAKER_01:
+entonces te queda la duda al final si está alineado con la organización o sus intereses van por otro camino al final, cosa que sube y gire.
+
+[1291.65s --> 1300.30s]  SPEAKER_00:
+Estoy siguiendo esa línea, ¿qué debería tener un magíster como para que usted lo recomiende como una inversión de dirección para una organización?
+
+[1304.74s --> 1306.11s]  SPEAKER_01:
+Que el resultado de
+
+[1308.09s --> 1315.51s]  SPEAKER_01:
+de la transformación que puede hacer a la persona ese magíster, le agregue valor a la organización en algún espacio.
+
+[1316.37s --> 1325.38s]  SPEAKER_01:
+Sea nuevas prácticas, sea modificar un tipo de servicio, sea abrir un área nueva de investigación, de desarrollo.
+
+[1325.40s --> 1333.53s]  SPEAKER_01:
+En el fondo que eso se concrete en algo, que no sea solo que la persona hoy día sabe más.
+
+[1334.01s --> 1335.17s]  SPEAKER_01:
+Eso genera cierto valor
+
+[1336.15s --> 1346.92s]  SPEAKER_01:
+pero mucho más valor para la persona que para la organización si es que no se transforma en algo tangible, observable o una práctica nueva o algo nuevo que haga que la organización sea distinta.
+
+[1346.94s --> 1358.94s]  SPEAKER_00:
+¿Y así dentro de su organización existen mecanismos formales de apoyo al financiamiento, principalmente a los posgrados y títulos?
+
+[1359.14s --> 1364.08s]  SPEAKER_01:
+O sea, de cierto modo sí, porque nosotros con la Chile tenemos convenio, entonces ya en sí tienen un
+
+[1364.79s --> 1368.49s]  SPEAKER_01:
+buen descuento si es que toma un postgrado.
+
+[1368.93s --> 1376.00s]  SPEAKER_01:
+Sobre todo con el área de postgrado.
+
+[1376.04s --> 1389.98s]  SPEAKER_01:
+Nosotros lo apoyamos a veces con en algunos cursos que hacen sobre todo en diplomado.
+
+[1390.05s --> 1391.11s]  SPEAKER_01:
+Entonces nosotros de repente
+
+[1392.61s --> 1409.52s]  SPEAKER_01:
+lo ayudamos en la parte más de cosas de psicología o algún expertizo, gente nuestra que hace algún ramo y la contraprestación a eso es que tenemos buenos descuentos en los programas.
+
+[1409.96s --> 1414.15s]  SPEAKER_00:
+Y eso ha sido la última pregunta de esta entrevista.
+
+[1414.19s --> 1415.69s]  SPEAKER_00:
+Muchas gracias por su testimonio.
+
+[1418.77s --> 1419.63s]  SPEAKER_01:
+Espero te sirva.
+
+[1419.95s --> 1420.85s]  SPEAKER_00:
+Sí, sirve demasiado.
+
+[1420.87s --> 1425.71s]  SPEAKER_00:
+Me entrega bastantes insights para tomar las decisiones de la construcción de este magister.
+
+[1426.99s --> 1427.63s]  SPEAKER_00:
+Y muchas gracias.
+
+[1427.71s --> 1437.84s]  SPEAKER_00:
+Te voy a enviar en un rato más el consentimiento informado para utilizar los datos y los resultados analíticos que vamos a conseguir con esta entrevista.
+
+[1438.58s --> 1438.90s]  SPEAKER_01:
+Super.
+
+[1439.20s --> 1440.22s]  SPEAKER_00:
+Ya pues, un gusto.
+
+[1440.26s --> 1441.24s]  SPEAKER_00:
+Un gusto enorme también.
+
+[1441.58s --> 1445.61s]  SPEAKER_00:
+Estoy muy nutrido personalmente con toda la información que entregas.
+
+[1446.47s --> 1447.03s]  SPEAKER_00:
+Ya, ok.
+
+[1447.05s --> 1448.01s]  SPEAKER_00:
+Que estés bien.
+
+[1448.05s --> 1449.84s]  SPEAKER_00:
+Que estés muy bien y estamos hablando.
+
+[1449.86s --> 1450.70s]  SPEAKER_00:
+Ya.
+
+[1450.74s --> 1451.00s]  SPEAKER_00:
+Saludos.
+
+[1451.02s --> 1451.24s]  SPEAKER_00:
+Chao.
